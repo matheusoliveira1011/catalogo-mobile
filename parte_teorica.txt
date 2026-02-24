@@ -1,0 +1,5 @@
+Os aplicativos móveis desempenham um papel fundamental no e-commerce, pois proporcionam praticidade e rapidez no acesso aos produtos por meio de dispositivos móveis. Com o crescimento do uso de smartphones, empresas que investem em aplicações móveis conseguem oferecer uma melhor experiência ao usuário e aumentar suas vendas.
+
+Um dos principais desafios no consumo de APIs REST com React Native é lidar com o carregamento de dados, tratamento de erros e organização das informações recebidas. Também é necessário garantir que o aplicativo continue funcionando corretamente mesmo em situações de falha de conexão.
+
+O desenvolvimento deste projeto permitiu aplicar os conceitos aprendidos em aula, como navegação entre telas utilizando React Navigation, consumo de dados de uma API externa com Axios e separação de responsabilidades entre componentes, telas e serviços, seguindo boas práticas de desenvolvimento mobile.
